@@ -1,14 +1,21 @@
 ## 使用技術
-Apollo client : https://github.com/apollographql/apollo-client
+Apollo client 
+Graphqlをjavascriptから使えるようにしたやつ
+* https://github.com/apollographql/apollo-client
 
 GraphCMS: 
+Grapqlのheadless コンテンツマネジメントシステム (wordpressのgraphqlバージョン）
 * https://qiita.com/ryo2132/items/ff847079d6927f263f73
 * https://graphcms.com/
+
+Spectacle
+react base の web スライドライブラリ
+
+* https://github.com/FormidableLabs/spectacle
 
 
 ## 現在の流れ
 Apollo Client を使用してGraphCMSからスライドデータを取得して表示している。
-
 
 ## 将来のイメージ
 **投稿の仕方は三種類**
